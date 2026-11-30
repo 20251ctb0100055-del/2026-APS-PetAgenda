@@ -31,7 +31,7 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 > 🔒 Preenchida na Aula 30, junto com a seção 3.2. Aqui entra um resumo das ferramentas com que o sistema seria construído.
 
 ## Demonstração
-
+Aula 29
 ![Tela principal](prototipos/tela-1.png)
 apoio a ia
 
